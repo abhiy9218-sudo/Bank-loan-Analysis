@@ -2,12 +2,15 @@
 Bank lose money when customer  fails to repay loans. Analyze customer data to identify high risk borrowers using python  SQL and Power BI 
 
 :- PROJECT OVERVIEW 
+
 The Customer Bank Loan Analysis project aims to analyze customer borrowing behavior, loan distribution, income patterns, credit scores, and loan risk levels. The project leverages SQL, Python, and Power BI to transform raw banking data into actionable insights for better lending decisions.
 
 :- BUSINESS PROBLEM
+
 Banks need to identify high-risk customers while maximizing loan approvals for trustworthy borrowers. Manual analysis is time-consuming and prone to errors. This project provides a data-driven solution to understand customer profiles, loan patterns, and risk categories.
 
 :- OBJECTIVE 
+
 > Analyze customer loan applications.
 > Study income and credit score patterns.
 > Identify high-risk loan applicants.
@@ -16,7 +19,9 @@ Banks need to identify high-risk customers while maximizing loan approvals for t
 > Create an interactive Power BI dashboard.
 
 :- TECHNOLOGY USED 
+
 > SQL
+
   Average credit score
   High risk customers
   Default rate by age group
@@ -33,19 +38,24 @@ Banks need to identify high-risk customers while maximizing loan approvals for t
   income group analysis
 
 > Python
+
   Exploratory data analysis(EDA)
   visualization
   risk score calculation
   insights generation
 
 > Power BI
+
 :- DASHBOARD KPIs
+
 Average Loan Amount
 Average Credit Score
 Average Income
 High Risk Count
 Total Customers
+
 :- DASHBOARD ANALYSIS 
+
 Customer Analysis
 Age Group Distribution
 Gender Distribution
@@ -66,6 +76,7 @@ Customer Segmentation
 
 
 :-KEY INSIGHTS
+
 > Young customers represent the largest loan applicant group.
 > Credit score significantly impacts customer risk levels.
 > Employment status influences loan eligibility.
@@ -73,14 +84,17 @@ Customer Segmentation
 > Risk categorization helps improve loan approval decisions.
 
 :- CONCLUSION
+
 The Customer Bank Loan Analysis project offers valuable insights into customer borrowing behavior and risk profiles. Using SQL, Python, and Power BI, the project enables banks to make informed lending decisions, reduce default risk, and improve overall portfolio management.
 
-:- FUTURE ENHANCEMENTS 
+:- FUTURE ENHANCEMENTS
+
 > Machine Learning Loan Prediction Model
 > Loan Default Forecasting
 > Customer Credit Risk Scoring
 > Real-Time Dashboard Updates
 
 :- AUTHOR
-Abhishek Yadav 
+
+Abhishek Yadav, 
 Data Analyst | SQL | Python | Power BI
